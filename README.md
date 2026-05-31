@@ -19,7 +19,7 @@ Parker is controlled wirelessly over Bluetooth and supports a full text-based co
 | Bluetooth | HC-06 |
 | Screws | M2 10mm (motor fixation), M3 10/20/25mm (structure assembly) — ~150 total |
 
-> The bases on each side need to be glued together. The symbol on top of the Upper Base also needs to be glued.
+> Some of the components can and should be changed for better alternatives
 
 ---
 
